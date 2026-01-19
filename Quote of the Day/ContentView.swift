@@ -8,14 +8,43 @@
 import SwiftUI
 
 struct ContentView: View {
+    private let quoteService: QuoteOfTheDayServiceProtocol
+
+    init(quoteService: QuoteOfTheDayServiceProtocol = QuoteOfTheDayService.shared) {
+        self.quoteService = quoteService
+    }
+
+    private var quote: Quote {
+        quoteService.getQuoteOfTheDay()
+    }
+
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        GeometryReader { geometry in
+            ScrollView {
+                VStack(spacing: 24) {
+                    Spacer(minLength: geometry.size.height * 0.15)
+
+                    Image(systemName: "quote.opening")
+                        .font(.system(size: 48))
+                        .foregroundStyle(.secondary)
+
+                    Text(quote.text)
+                        .font(.title2)
+                        .fontWeight(.medium)
+                        .multilineTextAlignment(.center)
+                        .padding(.horizontal, 32)
+
+                    Text("— \(quote.author)")
+                        .font(.body)
+                        .foregroundStyle(.secondary)
+                        .italic()
+
+                    Spacer(minLength: geometry.size.height * 0.15)
+                }
+                .frame(minWidth: geometry.size.width, minHeight: geometry.size.height)
+            }
         }
-        .padding()
+        .background(Color(.systemBackground))
     }
 }
 

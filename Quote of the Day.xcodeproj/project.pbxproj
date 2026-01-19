@@ -14,6 +14,18 @@
 		B955301C2EE610D200D4038A /* Quote_of_the_DayTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B955301B2EE610D200D4038A /* Quote_of_the_DayTests.swift */; };
 		B95530262EE610D200D4038A /* Quote_of_the_DayUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B95530252EE610D200D4038A /* Quote_of_the_DayUITests.swift */; };
 		B95530282EE610D200D4038A /* Quote_of_the_DayUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B95530272EE610D200D4038A /* Quote_of_the_DayUITestsLaunchTests.swift */; };
+		B9553040AAAAAA01000D4038 /* Quote.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9553041AAAAAA01000D4038 /* Quote.swift */; };
+		B9553042AAAAAA02000D4038 /* QuoteStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9553043AAAAAA02000D4038 /* QuoteStore.swift */; };
+		B9553044AAAAAA03000D4038 /* QuoteOfTheDayService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9553045AAAAAA03000D4038 /* QuoteOfTheDayService.swift */; };
+		B9553050BBBBBB01000D4038 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B9553051BBBBBB01000D4038 /* WidgetKit.framework */; };
+		B9553052BBBBBB02000D4038 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B9553053BBBBBB02000D4038 /* SwiftUI.framework */; };
+		B9553054BBBBBB03000D4038 /* QuoteWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9553055BBBBBB03000D4038 /* QuoteWidgetBundle.swift */; };
+		B9553056BBBBBB04000D4038 /* QuoteWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9553057BBBBBB04000D4038 /* QuoteWidget.swift */; };
+		B9553058BBBBBB05000D4038 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B955300E2EE610D100D4038A /* Assets.xcassets */; };
+		B9553059BBBBBB06000D4038 /* QuoteWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B955305ABBBBBB06000D4038 /* QuoteWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		B9553060BBBBBB07000D4038 /* Quote.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9553041AAAAAA01000D4038 /* Quote.swift */; };
+		B9553061BBBBBB08000D4038 /* QuoteStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9553043AAAAAA02000D4038 /* QuoteStore.swift */; };
+		B9553062BBBBBB09000D4038 /* QuoteOfTheDayService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9553045AAAAAA03000D4038 /* QuoteOfTheDayService.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -31,7 +43,28 @@
 			remoteGlobalIDString = B95530062EE610CF00D4038A;
 			remoteInfo = "Quote of the Day";
 		};
+		B955306CBBBBBB0A000D4038 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B9552FFF2EE610CF00D4038A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B955306DBBBBBB0A000D4038;
+			remoteInfo = QuoteWidgetExtension;
+		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		B955306EBBBBBB0B000D4038 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				B9553059BBBBBB06000D4038 /* QuoteWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		B95530072EE610CF00D4038A /* Quote of the Day.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Quote of the Day.app"; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -44,6 +77,14 @@
 		B95530212EE610D200D4038A /* Quote of the DayUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Quote of the DayUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		B95530252EE610D200D4038A /* Quote_of_the_DayUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Quote_of_the_DayUITests.swift; sourceTree = "<group>"; };
 		B95530272EE610D200D4038A /* Quote_of_the_DayUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Quote_of_the_DayUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		B9553041AAAAAA01000D4038 /* Quote.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Quote.swift; sourceTree = "<group>"; };
+		B9553043AAAAAA02000D4038 /* QuoteStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuoteStore.swift; sourceTree = "<group>"; };
+		B9553045AAAAAA03000D4038 /* QuoteOfTheDayService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuoteOfTheDayService.swift; sourceTree = "<group>"; };
+		B9553051BBBBBB01000D4038 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		B9553053BBBBBB02000D4038 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		B9553055BBBBBB03000D4038 /* QuoteWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuoteWidgetBundle.swift; sourceTree = "<group>"; };
+		B9553057BBBBBB04000D4038 /* QuoteWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuoteWidget.swift; sourceTree = "<group>"; };
+		B955305ABBBBBB06000D4038 /* QuoteWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = QuoteWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -68,6 +109,15 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		B955305BBBBBBB07000D4038 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B9553052BBBBBB02000D4038 /* SwiftUI.framework in Frameworks */,
+				B9553050BBBBBB01000D4038 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -75,9 +125,11 @@
 			isa = PBXGroup;
 			children = (
 				B95530092EE610CF00D4038A /* Quote of the Day */,
+				B955305CBBBBBB08000D4038 /* QuoteWidget */,
 				B955301A2EE610D200D4038A /* Quote of the DayTests */,
 				B95530242EE610D200D4038A /* Quote of the DayUITests */,
 				B95530082EE610CF00D4038A /* Products */,
+				B955305DBBBBBB09000D4038 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -87,6 +139,7 @@
 				B95530072EE610CF00D4038A /* Quote of the Day.app */,
 				B95530172EE610D200D4038A /* Quote of the DayTests.xctest */,
 				B95530212EE610D200D4038A /* Quote of the DayUITests.xctest */,
+				B955305ABBBBBB06000D4038 /* QuoteWidgetExtension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -96,6 +149,8 @@
 			children = (
 				B955300A2EE610CF00D4038A /* Quote_of_the_DayApp.swift */,
 				B955300C2EE610CF00D4038A /* ContentView.swift */,
+				B9553046AAAAAA04000D4038 /* Models */,
+				B9553047AAAAAA05000D4038 /* Services */,
 				B955300E2EE610D100D4038A /* Assets.xcassets */,
 				B95530102EE610D100D4038A /* Preview Content */,
 			);
@@ -127,6 +182,41 @@
 			path = "Quote of the DayUITests";
 			sourceTree = "<group>";
 		};
+		B9553046AAAAAA04000D4038 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B9553041AAAAAA01000D4038 /* Quote.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		B9553047AAAAAA05000D4038 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B9553043AAAAAA02000D4038 /* QuoteStore.swift */,
+				B9553045AAAAAA03000D4038 /* QuoteOfTheDayService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		B955305CBBBBBB08000D4038 /* QuoteWidget */ = {
+			isa = PBXGroup;
+			children = (
+				B9553055BBBBBB03000D4038 /* QuoteWidgetBundle.swift */,
+				B9553057BBBBBB04000D4038 /* QuoteWidget.swift */,
+			);
+			path = QuoteWidget;
+			sourceTree = "<group>";
+		};
+		B955305DBBBBBB09000D4038 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				B9553051BBBBBB01000D4038 /* WidgetKit.framework */,
+				B9553053BBBBBB02000D4038 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -137,10 +227,12 @@
 				B95530032EE610CF00D4038A /* Sources */,
 				B95530042EE610CF00D4038A /* Frameworks */,
 				B95530052EE610CF00D4038A /* Resources */,
+				B955306EBBBBBB0B000D4038 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				B955306FBBBBBB0C000D4038 /* PBXTargetDependency */,
 			);
 			name = "Quote of the Day";
 			productName = "Quote of the Day";
@@ -183,6 +275,23 @@
 			productReference = B95530212EE610D200D4038A /* Quote of the DayUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		B955306DBBBBBB0A000D4038 /* QuoteWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B9553070BBBBBB0D000D4038 /* Build configuration list for PBXNativeTarget "QuoteWidgetExtension" */;
+			buildPhases = (
+				B955305EBBBBBB0A000D4038 /* Sources */,
+				B955305BBBBBBB07000D4038 /* Frameworks */,
+				B955305FBBBBBB0A000D4038 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = QuoteWidgetExtension;
+			productName = QuoteWidgetExtension;
+			productReference = B955305ABBBBBB06000D4038 /* QuoteWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -204,6 +313,9 @@
 						CreatedOnToolsVersion = 15.4;
 						TestTargetID = B95530062EE610CF00D4038A;
 					};
+					B955306DBBBBBB0A000D4038 = {
+						CreatedOnToolsVersion = 15.4;
+					};
 				};
 			};
 			buildConfigurationList = B95530022EE610CF00D4038A /* Build configuration list for PBXProject "Quote of the Day" */;
@@ -222,6 +334,7 @@
 				B95530062EE610CF00D4038A /* Quote of the Day */,
 				B95530162EE610D200D4038A /* Quote of the DayTests */,
 				B95530202EE610D200D4038A /* Quote of the DayUITests */,
+				B955306DBBBBBB0A000D4038 /* QuoteWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
@@ -250,6 +363,14 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		B955305FBBBBBB0A000D4038 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B9553058BBBBBB05000D4038 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -259,6 +380,9 @@
 			files = (
 				B955300D2EE610CF00D4038A /* ContentView.swift in Sources */,
 				B955300B2EE610CF00D4038A /* Quote_of_the_DayApp.swift in Sources */,
+				B9553040AAAAAA01000D4038 /* Quote.swift in Sources */,
+				B9553042AAAAAA02000D4038 /* QuoteStore.swift in Sources */,
+				B9553044AAAAAA03000D4038 /* QuoteOfTheDayService.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -279,6 +403,18 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		B955305EBBBBBB0A000D4038 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B9553054BBBBBB03000D4038 /* QuoteWidgetBundle.swift in Sources */,
+				B9553056BBBBBB04000D4038 /* QuoteWidget.swift in Sources */,
+				B9553060BBBBBB07000D4038 /* Quote.swift in Sources */,
+				B9553061BBBBBB08000D4038 /* QuoteStore.swift in Sources */,
+				B9553062BBBBBB09000D4038 /* QuoteOfTheDayService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -291,6 +427,11 @@
 			isa = PBXTargetDependency;
 			target = B95530062EE610CF00D4038A /* Quote of the Day */;
 			targetProxy = B95530222EE610D200D4038A /* PBXContainerItemProxy */;
+		};
+		B955306FBBBBBB0C000D4038 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B955306DBBBBBB0A000D4038 /* QuoteWidgetExtension */;
+			targetProxy = B955306CBBBBBB0A000D4038 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -548,6 +689,60 @@
 			};
 			name = Release;
 		};
+		B9553071BBBBBB0E000D4038 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 484T9YJ76A;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = QuoteWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = QuoteWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "deadairx.Quote-of-the-Day.QuoteWidget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B9553072BBBBBB0F000D4038 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 484T9YJ76A;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = QuoteWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = QuoteWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "deadairx.Quote-of-the-Day.QuoteWidget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -583,6 +778,15 @@
 			buildConfigurations = (
 				B95530322EE610D200D4038A /* Debug */,
 				B95530332EE610D200D4038A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B9553070BBBBBB0D000D4038 /* Build configuration list for PBXNativeTarget "QuoteWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B9553071BBBBBB0E000D4038 /* Debug */,
+				B9553072BBBBBB0F000D4038 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
